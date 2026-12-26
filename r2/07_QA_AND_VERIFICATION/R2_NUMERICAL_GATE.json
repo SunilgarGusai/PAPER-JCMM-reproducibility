@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "records": 840,
+  "baseline": 720,
+  "tolerance": 1e-10,
+  "matching_nan_and_infinity_checked": true
+}
