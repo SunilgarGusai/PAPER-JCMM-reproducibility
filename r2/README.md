@@ -1,0 +1,3 @@
+# R2 revision reproducibility
+
+The R2 audit adds 120 mix-balanced evaluations to the 720 original baseline evaluations. The verified summary and numerical gate are included here. To reproduce, create `r2/03_COMPUTATION` with the original code, pinned requirements, canonical analysis CSV and regenerated `results_v2/all_replicates_v2.csv` following the root README. Keep the R2 scripts in `r2/03_COMPUTATION/code`. Create `r2/07_QA_AND_VERIFICATION`, then run `python code/paper022_r2_audit.py` and `python code/verify_r2.py` from `r2/03_COMPUTATION`. The journal supplementary archive contains the complete inputs and replicate outputs. No cluster-valid conformal guarantee is claimed.
